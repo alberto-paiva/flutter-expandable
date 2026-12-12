@@ -1,4 +1,4 @@
-# [5.0.1]
+# [5.0.2]
 
 * Migrate to standalone `material_ui` and `cupertino_ui` packages.
 
