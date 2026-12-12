@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:expandable/expandable.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() => runApp(MyApp());
 
@@ -84,7 +84,7 @@ class Card1 extends StatelessWidget {
                     padding: EdgeInsets.all(10),
                     child: Text(
                       "ExpandablePanel",
-                      style: Theme.of(context).textTheme.body2,
+                      style: Theme.of(context).textTheme.bodyLarge,
                     )),
                 collapsed: Text(
                   loremIpsum,
@@ -139,22 +139,20 @@ class Card2 extends StatelessWidget {
     }
 
     buildCollapsed1() {
-      return Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: <Widget>[
-            Padding(
-              padding: EdgeInsets.all(10),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  Text(
-                    "Expandable",
-                    style: Theme.of(context).textTheme.body1,
-                  ),
-                ],
+      return Column(crossAxisAlignment: CrossAxisAlignment.start, children: <Widget>[
+        Padding(
+          padding: EdgeInsets.all(10),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(
+                "Expandable",
+                style: Theme.of(context).textTheme.bodyMedium,
               ),
-            ),
-          ]);
+            ],
+          ),
+        ),
+      ]);
     }
 
     buildCollapsed2() {
@@ -166,26 +164,24 @@ class Card2 extends StatelessWidget {
     }
 
     buildExpanded1() {
-      return Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: <Widget>[
-            Padding(
-              padding: EdgeInsets.all(10),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  Text(
-                    "Expandable",
-                    style: Theme.of(context).textTheme.body1,
-                  ),
-                  Text(
-                    "3 Expandable widgets",
-                    style: Theme.of(context).textTheme.caption,
-                  ),
-                ],
+      return Column(crossAxisAlignment: CrossAxisAlignment.start, children: <Widget>[
+        Padding(
+          padding: EdgeInsets.all(10),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Text(
+                "Expandable",
+                style: Theme.of(context).textTheme.bodyMedium,
               ),
-            ),
-          ]);
+              Text(
+                "3 Expandable widgets",
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ],
+          ),
+        ),
+      ]);
     }
 
     buildExpanded2() {
@@ -252,14 +248,13 @@ class Card2 extends StatelessWidget {
                 children: <Widget>[
                   Builder(
                     builder: (context) {
-                      var controller =
-                          ExpandableController.of(context, required: true)!;
+                      var controller = ExpandableController.of(context, required: true)!;
                       return TextButton(
                         child: Text(
                           controller.expanded ? "COLLAPSE" : "EXPAND",
                           style: Theme.of(context)
                               .textTheme
-                              .button!
+                              .labelLarge!
                               .copyWith(color: Colors.deepPurple),
                         ),
                         onPressed: () {
@@ -333,7 +328,7 @@ class Card3 extends StatelessWidget {
                             "Items",
                             style: Theme.of(context)
                                 .textTheme
-                                .bodyText1!
+                                .bodyLarge!
                                 .copyWith(color: Colors.white),
                           ),
                         ),
