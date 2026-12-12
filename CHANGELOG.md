@@ -1,5 +1,9 @@
 # [5.0.1]
 
+* Migrate to standalone `material_ui` and `cupertino_ui` packages.
+
+# [5.0.1]
+
 * Added `theme` property to `ExpandableButton`.
 
 # [5.0.0]
